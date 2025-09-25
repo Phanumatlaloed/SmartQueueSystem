@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS smartqueue;
+USE smartqueue;
+
+CREATE TABLE IF NOT EXISTS queues (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    customer_name VARCHAR(100),
+    status VARCHAR(20)
+);

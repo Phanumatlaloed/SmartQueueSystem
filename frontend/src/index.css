@@ -1,0 +1,22 @@
+/* โหลด font จาก Google */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap');
+
+body {
+  font-family: 'Kanit', sans-serif;
+  background: linear-gradient(to right, #e0f7fa, #e1f5fe);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h5 {
+  font-weight: 600;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+button {
+  font-weight: 500;
+}
